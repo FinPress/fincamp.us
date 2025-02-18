@@ -4,6 +4,7 @@ namespace WordCamp\Tests;
 
 use WP_UnitTestCase;
 use WordCamp\SubRoles;
+use WordCamp\Tests\Database_TestCase;
 
 defined( 'WPINC' ) || die();
 
@@ -15,7 +16,7 @@ defined( 'WPINC' ) || die();
  *
  * @package WordCamp\Tests
  */
-class Test_SubRoles extends WP_UnitTestCase {
+class Test_SubRoles extends Database_TestCase {
 	/**
 	 * Reset global state between tests, for isolation.
 	 */
